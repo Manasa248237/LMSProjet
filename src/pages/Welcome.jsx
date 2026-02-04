@@ -1,6 +1,6 @@
 // src/pages/Welcome.jsx
-import { Routes, Route, useLocation, useLocation } from "react-router-dom";
-import WelcomeNavbar from "../components/WelcomeNavbar";
+import { Routes, Route, useLocation } from "react-router-dom";
+import WelcomeNav from "../components/WelcomeNav";
 import Dashboard from "./Dashboard";
 import Courses from "./Courses";
 import InstructorDashboard from "./InstructorDashboard"; // create this page
